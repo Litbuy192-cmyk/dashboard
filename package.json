@@ -1,0 +1,14 @@
+{ 
+  "name": "streaming-bridge",
+  "version": "1.0.0",
+  "description": "A streaming bridge application between Twitch and Kick.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "axios": "^0.21.1",
+    "dotenv": "^8.2.0"
+  }
+}
